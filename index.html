@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Website</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+        color: white;
+    }
+
+    header {
+        padding: 20px;
+        text-align: center;
+        background: rgba(0,0,0,0.3);
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 40px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background: white;
+        color: black;
+        width: 250px;
+        padding: 20px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 20px;
+        background: #4facfe;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #00c6ff;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: rgba(0,0,0,0.3);
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>My Cool Website</h1>
+    <p>Simple • Clean • Modern</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Design</h2>
+        <p>Beautiful modern layouts.</p>
+        <button>View</button>
+    </div>
+
+    <div class="card">
+        <h2>Code</h2>
+        <p>Clean and simple HTML & CSS.</p>
+        <button>View</button>
+    </div>
+
+    <div class="card">
+        <h2>Learn</h2>
+        <p>Easy to understand structure.</p>
+        <button>View</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
